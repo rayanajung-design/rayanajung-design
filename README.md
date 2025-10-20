@@ -50,10 +50,10 @@
 
 <div align="center">
 
-📫 **Email:** nazil.design@example.com  
+📫 **Email:** rayanajung@icloud.com  
 🐙 [GitHub](https://github.com/rayanajung-design)  
-🎨 [Figma](#)  
-💌 [Telegram](#)
+🎨 [Figma](rayanajung123@gmail.com)  
+💌 [Telegram](@irayazh)
 
 </div>
 
